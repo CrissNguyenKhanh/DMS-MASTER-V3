@@ -1,0 +1,22 @@
+.route-page-state {
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: clamp(24px, 6vw, 72px);
+  background: #081520;
+  color: #e8f4fa;
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+.route-page-state h1 { font-size: 1.5rem; }
+.route-page-state button, .route-page-state a {
+  display: inline-block;
+  margin: 8px 12px 0 0;
+  padding: 10px 16px;
+  border: 1px solid #52b5d1;
+  border-radius: 8px;
+  background: #12364a;
+  color: #e8f4fa;
+  font: inherit;
+  cursor: pointer;
+}
+.route-page-state :focus-visible { outline: 3px solid #7de7ff; outline-offset: 3px; }
